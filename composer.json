@@ -1,0 +1,18 @@
+{
+    "name": "91776/auth",
+    "autoload": {
+        "psr-4": {
+            "91776\\Auth\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "DhirajShevkani",
+            "email": "dhirajshevkani23@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^6.10",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
